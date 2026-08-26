@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Diária - Organize seu Dia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📅 Minha Agenda Diária</h1>
+            <p id="data-atual"></p>
+        </header>
+
+        <div class="content">
+            <div class="addTask-section">
+                <label>
+                    Início
+                    <input type="time" id="horario-input" required>
+                </label>
+                <label>
+                    Fim
+                    <input type="time" id="fim-input" required>
+                </label>
+                <input type="text" id="tarefa-input" placeholder="Digite a tarefa..." maxlength="100">
+                <button onclick="adicionarTarefa()">Adicionar</button>
+            </div>
+
+            <div class="agenda-container">
+                <div id="agenda-list"></div>
+            </div>
+        </div>
+
+        <footer>
+            <button onclick="limparTodas()" class="btn-danger">Limpar Todas as Tarefas</button>
+            <button onclick="exportarDados()" class="btn-secondary">📥 Exportar</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

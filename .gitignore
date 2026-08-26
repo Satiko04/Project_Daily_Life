@@ -1,0 +1,15 @@
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Segredos e arquivos locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs e arquivos temporários
+*.log
+*.tmp
